@@ -1,3 +1,5 @@
+Description: Explain the purpose of the site and what functionality you implemented. Include a few relevant screenshots showing what the site can do, and write a short paragraph describing each one.
+
 # Welcome to the WishList
 
 This app allows a user to list out three wishes he would like to have. These wishes could be objects he'd like to buy, places he'd like to visit, etc. He could list them out and his friends and loved ones can have the chance to present him those wishes.
