@@ -13,7 +13,9 @@ bdYear - The birth year of the user.
 gender - The gender of the user.
 profilePic - A link to the profile picture of the user.
 friendList - A list containing the friends that the user adds.
+
 ![The JSON structure is:](https://github.com/YazanHalawa/webApp/blob/master/Images/personSchema.png)
+
 
 ###The second one is called wishList schema and it handles everything that relates to the wish list items. 
 ownerUserName - The person who's profile we are in
