@@ -2,7 +2,11 @@ Description: Explain the purpose of the site and what functionality you implemen
 
 ### Purpose of the site:
 
-This app allows a user to list out three wishes he would like to have. These wishes could be objects he'd like to buy, places he'd like to visit, etc. He could list them out and his friends and loved ones can have the chance to present him those wishes.
+Its that time of the year again and you need to get your friend present. You say to your self: "I don't know what he/she wants, and it is inconvenient to ask because I don't want him/her to know that I am getting him/her a present."  Here is the answer to all your troubles.  A webApp that tells you what they want and wish to have.
+
+Disclaimer:  App has problems working on Safari.  
+
+##Following is the functionality we implemented
 
 ### Login Page
 ![When we put in the website, we get the very first page - login page.](https://github.com/YazanHalawa/webApp/blob/master/Images/homePage.png) 
