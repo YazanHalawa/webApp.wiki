@@ -22,3 +22,16 @@ This app allows a user to list out three wishes he would like to have. These wis
 
 # View Friends
 ![When we click on view friends the following appears.]()  Here they are allowed to view the friends they added with their picture and names next to the picture.  Clicking on the name or picture (the whole general area) would direct them to the profile of the friend.
+
+# LogOut
+When the user clicks on this button he is directed to the login page.  He is exited from his profile.  
+
+# Deactivate Account
+![When we click on de-activate account the following appears.]()  The user is asked to confirm his choice.  When he confirms this his account is removed including all his reservations to the various wishes to his different friends.  
+
+# Edit Wish List 
+![When we click on Edit Wish List it directs to the following page.]() Here the user can change/update his wish-list.  
+
+# Reserve Wish
+Reserve Wish option allows a friend to reserve a particular wish for his/her friend. 
+ 
