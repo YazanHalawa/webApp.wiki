@@ -58,15 +58,18 @@ Reserve Wish option allows a friend to reserve a particular wish for his/her fri
  
 ##Following is the "ADDITIONAL" functionality we implemented
 
-###![Color Scheme for the navigation bar](https://github.com/YazanHalawa/webApp/blob/master/Images/colorScheme.png)
+### Color Scheme for the navigation bar
+![The following user chose a yellow color.](https://github.com/YazanHalawa/webApp/blob/master/Images/colorScheme.png)
 
 ### Deactivate Account
 ![When we click on de-activate account the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/deactivateAccount.png)
  
 The user is asked to confirm his choice.  When he confirms this his account is removed including all his reservations to the various wishes to his different friends.  
 
-###![Email notification for cancelled wish items](https://github.com/YazanHalawa/webApp/blob/master/Images/cancelWishList.png)
+### Email notification for cancelled wish items
+![It looks like this.](https://github.com/YazanHalawa/webApp/blob/master/Images/cancelWishList.png)
 
-###![Contact us Page]()
+### Contact us Page
+![Contact us Page appears like the following.]()
 
 
