@@ -18,7 +18,7 @@ Here the user if he is already existing in the database could log in with his cr
 The page asks for the first and last name of the user.  In addition it asks for an e-mail address (which becomes the username of the user), password, birth-date, 3 wishes, gender.  When the user clicks on SignUp he gets directed to the login page.
 
 ### Navigation Bar
-![When a user logs in he sees the navigation bar.](https://github.com/YazanHalawa/webApp/blob/master/Images/NavBar.png) 
+![When a user logs in he sees the navigation bar.](https://github.com/YazanHalawa/webApp/blob/master/Images/navBar.png) 
 
 This bar allows him to go to his Profile, contains a drop-down menu that allows him to add friend, remove friend and view his friends. It also permits him to log out, deactivate his account should he choose to. On the top right it greets the user with his name e.g. "Hello Eunice".
 
