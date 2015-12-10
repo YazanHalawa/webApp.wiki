@@ -47,7 +47,7 @@ Here they are allowed to view the friends they added with their picture and name
 When the user clicks on this button he is directed to the login page.  He is exited from his profile.  
 
 ### Deactivate Account
-![When we click on de-activate account the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/deactivateAccount.png
+![When we click on de-activate account the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/deactivateAccount.png)
  
 The user is asked to confirm his choice.  When he confirms this his account is removed including all his reservations to the various wishes to his different friends.  
 
