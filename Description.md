@@ -70,6 +70,6 @@ The user is asked to confirm his choice.  When he confirms this his account is r
 ![It looks like this.](https://github.com/YazanHalawa/webApp/blob/master/Images/cancelWishList.png)
 
 ### Contact us Page
-![Contact us Page appears like the following.]()
+![Contact us Page appears like the following.](https://github.com/YazanHalawa/webApp/blob/master/Images/contactUsPage.png)
 
 
