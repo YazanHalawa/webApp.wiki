@@ -2,7 +2,7 @@ Description: Explain the purpose of the site and what functionality you implemen
 
 ### Purpose of the site:
 
-Its that time of the year again and you need to get your friend present. You say to your self: "I don't know what he/she wants, and it is inconvenient to ask because I don't want him/her to know that I am getting him/her a present."  Here is the answer to all your troubles.  A webApp that tells you what they want and wish to have.
+Its that time of the year again and you need to get your friend a gift. You say to your self: "I don't know what he/she wants, and it is inconvenient to ask because I don't want him/her to know that I am getting him/her a present."  Here is the answer to all your troubles.  A webApp that tells you what they want and wish to have.
 
 Disclaimer:  App has problems working on Safari.  
 
