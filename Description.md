@@ -3,25 +3,25 @@
 This app allows a user to list out three wishes he would like to have. These wishes could be objects he'd like to buy, places he'd like to visit, etc. He could list them out and his friends and loved ones can have the chance to present him those wishes.
 
 # Login Page
-![When we put in the website, we get the very first page - login page.]() Here the user if he is already existing in the database could log in with his credentials or he could sign up to the website.
+![When we put in the website, we get the very first page - login page.](https://github.com/YazanHalawa/webApp/blob/master/Images/Home_Page.png) Here the user if he is already existing in the database could log in with his credentials or he could sign up to the website.
 
 # SignUp Page
-![If the user clicks on Sign UP it redirects to the following page.]() The page asks for the first and last name of the user.  In addition it asks for an e-mail address (which becomes the username of the user), password, birth-date, 3 wishes, gender.  When the user clicks on SignUp he gets directed to the login page.
+![If the user clicks on Sign UP it redirects to the following page.](https://github.com/YazanHalawa/webApp/blob/master/Images/SignUp_Page.png) The page asks for the first and last name of the user.  In addition it asks for an e-mail address (which becomes the username of the user), password, birth-date, 3 wishes, gender.  When the user clicks on SignUp he gets directed to the login page.
 
 # Navigation Bar
-![When a user logs in he sees the navigation bar.]() This bar allows him to go to his Profile, contains a drop-down menu that allows him to add friend, remove friend and view his friends. It also permits him to log out, deactivate his account should he choose to. On the top right it greets the user with his name e.g. "Hello Eunice".
+![When a user logs in he sees the navigation bar.](https://github.com/YazanHalawa/webApp/blob/master/Images/NavBar.png) This bar allows him to go to his Profile, contains a drop-down menu that allows him to add friend, remove friend and view his friends. It also permits him to log out, deactivate his account should he choose to. On the top right it greets the user with his name e.g. "Hello Eunice".
 
 # Profile
-![The user views the following when he clicks on profile in the navigation bar.]() In the profile the birthday is listed so that friends could reserve wishes on that day although reserving wishes is not necessarily limited to just the birthday.  The profile also provides a picture so that friends are able to recognize and put an image to a name.  The information provided is rudimentary but could be expanded to having a wall where friends could give birthday wishes.
+![The user views the following when he clicks on profile in the navigation bar.](https://github.com/YazanHalawa/webApp/blob/master/Images/ProfilePic_Page.png) In the profile the birthday is listed so that friends could reserve wishes on that day although reserving wishes is not necessarily limited to just the birthday.  The profile also provides a picture so that friends are able to recognize and put an image to a name.  The information provided is rudimentary but could be expanded to having a wall where friends could give birthday wishes.
 
 # Add Friend
-![When we click on add friend the following appears.]()  Here they are allowed to enter the e-mail address of the friend they would like to add.  If the friend's information exists in the database (if he signed up and has an existing account) the friend is added and it indicates showing "Friend added!".  Otherwise it lets the user know that "Friend already exists or is not in the database!"
+![When we click on add friend the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/addFriend.png)  Here they are allowed to enter the e-mail address of the friend they would like to add.  If the friend's information exists in the database (if he signed up and has an existing account) the friend is added and it indicates showing "Friend added!".  Otherwise it lets the user know that "Friend already exists or is not in the database!"
 
 # Remove Friend
-![When we click on remove friend the following appears.]()  Here they are allowed to enter the e-mail address of the friend they would like to remove.  If the friend's information exists in the database (if he signed up and has an existing account) the friend is removed and it indicates showing "Friend removed!".  
+![When we click on remove friend the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/removeFriend.png)  Here they are allowed to enter the e-mail address of the friend they would like to remove.  If the friend's information exists in the database (if he signed up and has an existing account) the friend is removed and it indicates showing "Friend removed!".  
 
 # View Friends
-![When we click on view friends the following appears.]()  Here they are allowed to view the friends they added with their picture and names next to the picture.  Clicking on the name or picture (the whole general area) would direct them to the profile of the friend.
+![When we click on view friends the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/viewFriends.png)  Here they are allowed to view the friends they added with their picture and names next to the picture.  Clicking on the name or picture (the whole general area) would direct them to the profile of the friend.
 
 # LogOut
 When the user clicks on this button he is directed to the login page.  He is exited from his profile.  
