@@ -40,6 +40,7 @@ The user is asked to confirm his choice.  When he confirms this his account is r
 
 # Edit Wish List 
 ![When we click on Edit Wish List it directs to the following page.](https://github.com/YazanHalawa/webApp/blob/master/Images/editWishList.png) 
+
 Here the user can change/update his wish-list.  
 
 # Reserve Wish
