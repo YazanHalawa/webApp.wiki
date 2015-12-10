@@ -8,6 +8,7 @@ Here the user if he is already existing in the database could log in with his cr
 
 # SignUp Page
 ![If the user clicks on Sign UP it redirects to the following page.](https://github.com/YazanHalawa/webApp/blob/master/Images/signUpPage.png) 
+
 The page asks for the first and last name of the user.  In addition it asks for an e-mail address (which becomes the username of the user), password, birth-date, 3 wishes, gender.  When the user clicks on SignUp he gets directed to the login page.
 
 # Navigation Bar
