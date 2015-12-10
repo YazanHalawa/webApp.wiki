@@ -61,6 +61,8 @@ Reserve Wish option allows a friend to reserve a particular wish for his/her fri
 ### Color Scheme for the navigation bar
 ![The following user chose a yellow color.](https://github.com/YazanHalawa/webApp/blob/master/Images/colorScheme.png)
 
+The user could choose to change his navigation bar look to the following colors: white, orange, yellow, black, blue, red, purple.  He needs to log out and log back in for the changes to take effect.
+
 ### Deactivate Account
 ![When we click on de-activate account the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/deactivateAccount.png)
  
@@ -69,7 +71,11 @@ The user is asked to confirm his choice.  When he confirms this his account is r
 ### Email notification for cancelled wish items
 ![It looks like this.](https://github.com/YazanHalawa/webApp/blob/master/Images/cancelWishList.png)
 
+Every time a user chooses to cancel a wishList that was reserved an email will be sent to the person who reserved the item.
+
 ### Contact us Page
 ![Contact us Page appears like the following.](https://github.com/YazanHalawa/webApp/blob/master/Images/contactUsPage.png)
+
+This page allows a user to send us (the creators of the web-page) an e-mail with questions and queries etc.  
 
 
