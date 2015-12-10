@@ -46,11 +46,6 @@ Here they are allowed to view the friends they added with their picture and name
 
 When the user clicks on this button he is directed to the login page.  He is exited from his profile.  
 
-### Deactivate Account
-![When we click on de-activate account the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/deactivateAccount.png)
- 
-The user is asked to confirm his choice.  When he confirms this his account is removed including all his reservations to the various wishes to his different friends.  
-
 ### Edit Wish List 
 ![When we click on Edit Wish List it directs to the following page.](https://github.com/YazanHalawa/webApp/blob/master/Images/editWishList.png) 
 
@@ -61,3 +56,17 @@ Here the user can change/update his wish-list.
 
 Reserve Wish option allows a friend to reserve a particular wish for his/her friend. 
  
+##Following is the "ADDITIONAL" functionality we implemented
+
+###![Color Scheme for the navigation bar]()
+
+### Deactivate Account
+![When we click on de-activate account the following appears.](https://github.com/YazanHalawa/webApp/blob/master/Images/deactivateAccount.png)
+ 
+The user is asked to confirm his choice.  When he confirms this his account is removed including all his reservations to the various wishes to his different friends.  
+
+###![Email notification for cancelled wish items]()
+
+###![Contact us Page]()
+
+
